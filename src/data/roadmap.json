@@ -1,0 +1,196 @@
+{
+    "goal_id": "soc-eng-mastery-v1",
+    "total_estimated_time": "32h 00m",
+    "nodes": [
+        {
+            "node_id": "se-ethics-01",
+            "title": "Ethics, Law & The White Hat Mindset",
+            "description": "Understand the critical legal boundaries between professional penetration testing and criminal fraud. Learn the 'Rules of Engagement'.",
+            "category": "foundational",
+            "estimated_time": "2h",
+            "prerequisites": [],
+            "content_resources": [
+                {
+                    "id": "res-ethics-01",
+                    "title": "The Social Engineering Code of Ethics",
+                    "url": "https://www.social-engineer.org/framework/general-discussion/code-of-ethics/",
+                    "type": "article",
+                    "platform": "Social-Engineer.org",
+                    "duration": "45m"
+                },
+                {
+                    "id": "res-ethics-02",
+                    "title": "Computer Fraud and Abuse Act (CFAA) Overview",
+                    "url": "https://www.nacdl.org/Landing/ComputerFraudandAbuseAct",
+                    "type": "article",
+                    "platform": "NACDL",
+                    "duration": "30m"
+                }
+            ]
+        },
+        {
+            "node_id": "se-psych-02",
+            "title": "Psychology of Persuasion",
+            "description": "Master the 6 principles of influence (Reciprocity, Scarcity, Authority, Consistency, Liking, Consensus) defined by Dr. Robert Cialdini.",
+            "category": "foundational",
+            "estimated_time": "6h",
+            "prerequisites": [],
+            "content_resources": [
+                {
+                    "id": "res-psych-01",
+                    "title": "Influence: The Psychology of Persuasion (Summary)",
+                    "url": "https://www.youtube.com/watch?v=cFdCzN7RYbw",
+                    "type": "video",
+                    "platform": "YouTube",
+                    "duration": "15m"
+                },
+                {
+                    "id": "res-psych-02",
+                    "title": "Cognitive Biases in Social Engineering",
+                    "url": "https://www.sans.org/white-papers/36557/",
+                    "type": "article",
+                    "platform": "SANS Institute",
+                    "duration": "1h"
+                }
+            ]
+        },
+        {
+            "node_id": "se-osint-03",
+            "title": "OSINT (Open Source Intelligence)",
+            "description": "Learn to gather passive intelligence on targets using public databases, social media, and search engines to build a profile before engagement.",
+            "category": "practical",
+            "estimated_time": "5h 30m",
+            "prerequisites": [
+                "se-ethics-01"
+            ],
+            "content_resources": [
+                {
+                    "id": "res-osint-01",
+                    "title": "OSINT Framework",
+                    "url": "https://osintframework.com/",
+                    "type": "quiz",
+                    "platform": "Interactive Tool",
+                    "duration": "1h"
+                },
+                {
+                    "id": "res-osint-02",
+                    "title": "SANS OSINT Summit: The Art of the Search",
+                    "url": "https://www.youtube.com/watch?v=qwA6MmbeGNo",
+                    "type": "video",
+                    "platform": "YouTube",
+                    "duration": "45m"
+                }
+            ]
+        },
+        {
+            "node_id": "se-pretext-04",
+            "title": "Pretexting & Scenario Building",
+            "description": "Develop the skill of creating believable scenarios (pretexts) and personas to engage targets without raising suspicion.",
+            "category": "practical",
+            "estimated_time": "4h",
+            "prerequisites": [
+                "se-psych-02",
+                "se-osint-03"
+            ],
+            "content_resources": [
+                {
+                    "id": "res-pretext-01",
+                    "title": "The Art of Pretexting",
+                    "url": "https://www.social-engineer.org/framework/psychological-principles/pretexting/",
+                    "type": "article",
+                    "platform": "Social-Engineer.org",
+                    "duration": "1h"
+                }
+            ]
+        },
+        {
+            "node_id": "se-elicitation-05",
+            "title": "Elicitation Techniques",
+            "description": "Learn conversational methods to extract sensitive information discreetly (e.g., 'The Correction Strategy', 'Feigned Ignorance').",
+            "category": "advanced",
+            "estimated_time": "3h 30m",
+            "prerequisites": [
+                "se-pretext-04"
+            ],
+            "content_resources": [
+                {
+                    "id": "res-elicit-01",
+                    "title": "Elicitation: The Art of Gathering Info",
+                    "url": "https://www.fbi.gov/file-repository/elicitation-brochure.pdf/view",
+                    "type": "article",
+                    "platform": "FBI.gov",
+                    "duration": "30m"
+                },
+                {
+                    "id": "res-elicit-02",
+                    "title": "Chris Hadnagy - Hacking the Human",
+                    "url": "https://www.youtube.com/watch?v=9L9jZ-v-gEQ",
+                    "type": "video",
+                    "platform": "YouTube",
+                    "duration": "1h"
+                }
+            ]
+        },
+        {
+            "node_id": "se-bodylang-06",
+            "title": "Non-Verbal Comm & Micro-expressions",
+            "description": "Analyze body language and facial micro-expressions to detect deception and establish rapport (based on Paul Ekman/Joe Navarro).",
+            "category": "advanced",
+            "estimated_time": "5h",
+            "prerequisites": [
+                "se-psych-02"
+            ],
+            "content_resources": [
+                {
+                    "id": "res-body-01",
+                    "title": "Joe Navarro: The Power of Nonverbal Communication",
+                    "url": "https://www.youtube.com/watch?v=HL-B7aB5c9w",
+                    "type": "video",
+                    "platform": "YouTube",
+                    "duration": "15m"
+                }
+            ]
+        },
+        {
+            "node_id": "se-vector-07",
+            "title": "Attack Vectors: Phishing & Vishing",
+            "description": "Understand the technical and psychological construction of email attacks (Phishing) and voice attacks (Vishing).",
+            "category": "practical",
+            "estimated_time": "4h",
+            "prerequisites": [
+                "se-pretext-04"
+            ],
+            "content_resources": [
+                {
+                    "id": "res-vish-01",
+                    "title": "DEF CON 27 - Social Engineering Village - Vishing Competition",
+                    "url": "https://www.youtube.com/watch?v=BjXyHhVn-jU",
+                    "type": "video",
+                    "platform": "YouTube",
+                    "duration": "1h"
+                }
+            ]
+        },
+        {
+            "node_id": "se-defense-08",
+            "title": "Defense & Mitigation",
+            "description": "Learn how organizations defend against SE, including 2FA, verification protocols, and security awareness training.",
+            "category": "advanced",
+            "estimated_time": "2h",
+            "prerequisites": [
+                "se-vector-07",
+                "se-elicitation-05"
+            ],
+            "content_resources": [
+                {
+                    "id": "res-def-01",
+                    "title": "NIST Guide to Protecting Integrity (SE Section)",
+                    "url": "https://csrc.nist.gov/pubs/sp/800/12/r1/final",
+                    "type": "article",
+                    "platform": "NIST.gov",
+                    "duration": "1h"
+                }
+            ]
+        }
+    ]
+}
